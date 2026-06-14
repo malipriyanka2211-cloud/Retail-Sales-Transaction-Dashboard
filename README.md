@@ -92,7 +92,7 @@ The dataset contains the following columns:
 
 # 📷 Dashboard Preview
 
-![Dashboard](images/dashboard.png)
+![Dashboard](https://github.com/malipriyanka2211-cloud/Retail-Sales-Transaction-Dashboard/blob/main/Retail%20Dashboard.png)
 
 ---
 
