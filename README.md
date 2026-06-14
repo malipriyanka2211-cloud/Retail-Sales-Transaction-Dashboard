@@ -1,41 +1,114 @@
 # Retail Sales Transaction Dashboard
-# 📊   Overview
-An interactive Power BI dashboard analyzing retail sales transactions. It highlights KPIs, customer behavior, payment preferences, product category performance, and store‑wise sales trends to uncover actionable business insights.
+# 📌 Project Overview
 
-# 🔑 Key Metrics
-Total Sales: 569.89K
+This project focuses on analyzing retail sales transaction data using **Power BI**. The dashboard provides insights into sales performance, customer segments, product categories, payment methods, and store locations.
 
-Average Discount: 9.63%
+---
 
-Average Price per Unit: 261.73
+# 🎯 Business Objective
 
-Average Quantity: 10.73
+- Analyze overall sales performance.
+- Understand customer purchasing behavior.
+- Compare sales across different product categories.
+- Analyze payment method preferences.
+- Identify top-performing store locations.
+- Explore the relationship between quantity sold and total sales.
 
-# 📈 Features
-Customer segmentation (New, Regular, Returning, VIP)
+---
 
-Payment method analysis (Online, Credit, Cash, Debit)
+# 📂 Dataset Information
 
-Product category performance (Groceries, Clothing, Electronics, Furniture, Books)
+The dataset contains the following columns:
 
-Store location comparison (Chicago, Miami, New York, Los Angeles, Houston)
+- id
+- customer_type
+- payment_method
+- product_category
+- quantity
+- price_per_unit
+- discount_percent
+- store_location
+- total_sales
 
-Trend analysis showing correlation between quantity and sales
+---
 
-# 🛠 Tools Used
-Power BI for data modeling and visualization
+# 📊 Dashboard Features
 
-Data Cleaning & Transformation for preparing transaction records
+## 🔹 KPI Cards
 
-Interactive Filters for customer type, payment method, and store location
+- Total Sales
+- Average Discount
+- Average Price per Unit
+- Average Quantity
 
-# 📌 Insights
-VIP customers contribute the highest share of sales
+## 🔹 Sales by Customer Type
 
-Online payments dominate transactions at 37%
+- VIP
+- Regular
+- Returning
+- New
 
-Groceries and Clothing lead product category sales
+## 🔹 Sales by Payment Method
 
-Chicago is the top‑performing store location
+- Online Payment
+- Credit Card
+- Cash
+- Debit Card
 
-Positive correlation between quantity purchased and total sales
+## 🔹 Sales by Product Category
+
+- Groceries
+- Clothing
+- Electronics
+- Furniture
+- Books
+
+## 🔹 Sales by Store Location
+
+- Compare total sales across store locations.
+
+## 🔹 Quantity vs Total Sales
+
+- Analyze the relationship between quantity purchased and total sales.
+
+## 🔹 Interactive Filters
+
+- Customer Type
+- Payment Method
+- Store Location
+
+---
+
+# 🛠 Tools & Technologies
+
+- Power BI Desktop
+- Power Query
+- DAX
+- Microsoft Excel / CSV
+- Data Modeling
+- Data Visualization
+
+---
+
+# 📷 Dashboard Preview
+
+![Dashboard](images/dashboard.png)
+
+---
+
+# 📈 Key Insights
+
+- VIP customers contribute the highest total sales.
+- Online Payments are the most preferred payment method.
+- Groceries generate the highest sales among product categories.
+- Chicago is the top-performing store location.
+- Total sales generally increase with higher purchase quantities.
+
+---
+
+# 🔗 Connect With Me
+
+- Priyanka Mali
+- M.Sc. Applied Statistics & Informatics
+- Aspiring Data Analyst
+- Skilled in Power BI, SQL, Python, and Excel
